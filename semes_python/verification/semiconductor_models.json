@@ -1,0 +1,148 @@
+{
+  "audit": {
+    "images": 172,
+    "main_images": 160,
+    "classes": [
+      1,
+      3,
+      4,
+      6
+    ],
+    "source": "Carinthia-S / CC BY 4.0 / original bytes"
+  },
+  "device": "cpu",
+  "split": "split  label\ntest   1         8\n       3         8\n       4         8\n       6         8\ntrain  1        24\n       3        24\n       4        24\n       6        24\nval    1         8\n       3         8\n       4         8\n       6         8",
+  "classifiers": {
+    "hog": {
+      "validation_macro_f1": 0.871584008097166,
+      "test": {
+        "accuracy": 0.875,
+        "balanced_accuracy": 0.875,
+        "macro_f1": 0.8714614590775582,
+        "classes": [
+          1,
+          3,
+          4,
+          6
+        ],
+        "confusion": [
+          [
+            8,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            5,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            7,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            8
+          ]
+        ]
+      }
+    },
+    "resnet": {
+      "validation_macro_f1": 1.0,
+      "test": {
+        "accuracy": 0.9375,
+        "balanced_accuracy": 0.9375,
+        "macro_f1": 0.9373774509803922,
+        "classes": [
+          1,
+          3,
+          4,
+          6
+        ],
+        "confusion": [
+          [
+            8,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            7,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            7,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            8
+          ]
+        ]
+      }
+    },
+    "dino": {
+      "validation_macro_f1": 1.0,
+      "test": {
+        "accuracy": 0.96875,
+        "balanced_accuracy": 0.96875,
+        "macro_f1": 0.9686274509803922,
+        "classes": [
+          1,
+          3,
+          4,
+          6
+        ],
+        "confusion": [
+          [
+            8,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            8,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            7,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            8
+          ]
+        ]
+      }
+    }
+  },
+  "segmentation": {
+    "input_size": 128,
+    "epochs": 30,
+    "pixel_threshold": 0.9,
+    "test_all_mean_iou": 0.5833774229040066,
+    "test_foreground_mean_iou": 0.527836563872009,
+    "test_foreground_mean_dice": 0.6679737094680575,
+    "empty_truth_false_positive_images": 2,
+    "caveat": "Educational subset, no lot-independent qualification; resizing to 128 may lose defects."
+  },
+  "selection": "C by validation macro-F1; weights by validation loss; threshold by validation foreground Dice. Test untouched until final evaluation."
+}

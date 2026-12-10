@@ -1,0 +1,6 @@
+{
+  "model": "ResNet18 IMAGENET1K_V1",
+  "sha256": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec",
+  "source": "https://pytorch.org/vision/stable/models/generated/torchvision.models.resnet18.html",
+  "usage": "Pretrained ImageNet backbone; head is trained on the VisA training split."
+}
